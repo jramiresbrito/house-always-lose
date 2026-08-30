@@ -1,4 +1,4 @@
--- Headless tests for Rigged Game Corner.
+-- Headless tests for House Always Lose.
 --
 -- The mod replaces a handful of pure functions on the two Game Corner screen
 -- modules, so the suite stands in just enough of each -- SlotMachine.window and
@@ -6,8 +6,8 @@
 -- proves the replacements force a win when the toggle is on and delegate to the
 -- cart's own function when it is off. No engine source, any Lua 5.1+:
 --
---   lua tests/rigged_game_corner_test.lua
-local MOD_DIR = os.getenv("RIGGED_GAME_CORNER_DIR") or "."
+--   lua tests/house_always_lose_test.lua
+local MOD_DIR = os.getenv("HOUSE_ALWAYS_LOSE_DIR") or "."
 
 local fails = 0
 local function check(name, ok, extra)

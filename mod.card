@@ -1,7 +1,7 @@
 -- Sharing metadata.  Read by tooling and the manager detail pane; never by
 -- the loader's merge.
 return {
-  summary = "Goldenrod's Game Corner, rigged in your favour: slots always jackpot, Card Flip always wins.",
+  summary = "At Goldenrod's Game Corner the house always loses: slots jackpot, Card Flip always wins.",
   author = "jramiresbrito",
   tags = { "cheat", "quality-of-life", "game-corner", "coins", "gen2" },
   differences = {

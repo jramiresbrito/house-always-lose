@@ -1,4 +1,4 @@
--- Rigged Game Corner -- the Goldenrod casino, but the house is you.
+-- House Always Lose -- the Goldenrod casino, but the house is you.
 --
 -- Two machines live in the Goldenrod Game Corner, and both decide their outcome
 -- in pure functions the screen calls by name (src/ui/gen2/SlotMachine.lua and
@@ -58,8 +58,8 @@ return function(mod)
 
   -- ---------------------------------------------------------------- slots
   local okSlots, Slots = pcall(require, "src.ui.gen2.SlotMachine")
-  if okSlots and type(Slots) == "table" and not Slots._riggedGameCornerInstalled then
-    Slots._riggedGameCornerInstalled = true
+  if okSlots and type(Slots) == "table" and not Slots._houseAlwaysLoseInstalled then
+    Slots._houseAlwaysLoseInstalled = true
 
     -- The resting slot that shows SEVEN in the MIDDLE row of each reel, found by
     -- scanning rather than hard-coded: SlotMachine.window returns bottom,
@@ -120,8 +120,8 @@ return function(mod)
 
   -- ------------------------------------------------------------ card flip
   local okCard, Card = pcall(require, "src.ui.gen2.CardFlip")
-  if okCard and type(Card) == "table" and not Card._riggedGameCornerInstalled then
-    Card._riggedGameCornerInstalled = true
+  if okCard and type(Card) == "table" and not Card._houseAlwaysLoseInstalled then
+    Card._houseAlwaysLoseInstalled = true
 
     -- The highest-paying card the square at (x, y) accepts, or nil for a square
     -- no card can win (the four impossible corners). Uses the cart's own
@@ -156,5 +156,5 @@ return function(mod)
   end
 
   mod.exports.version = "0.1.0"
-  mod.log:info("rigged_game_corner 0.1.0")
+  mod.log:info("house_always_lose 0.1.0")
 end

@@ -23,15 +23,15 @@ permissions:
   contents: write
 
 concurrency:
-  group: rigged-game-corner-release
+  group: house-always-lose-release
   cancel-in-progress: false
 
 jobs:
   release:
     runs-on: ubuntu-latest
     env:
-      MOD_ID: rigged_game_corner
-      REPO_SLUG: jramiresbrito/rigged-game-corner
+      MOD_ID: house_always_lose
+      REPO_SLUG: jramiresbrito/house-always-lose
     steps:
       - name: Checkout
         uses: actions/checkout@v4

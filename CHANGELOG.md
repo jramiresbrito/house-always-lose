@@ -20,4 +20,4 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   off, so the real odds return with no reload. The bet, the reels, the face-up
   card, the coin-case cap and every payout animation are untouched.
 
-[0.1.0]: https://github.com/jramiresbrito/rigged-game-corner/releases/tag/v0.1.0
+[0.1.0]: https://github.com/jramiresbrito/house-always-lose/releases/tag/v0.1.0

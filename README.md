@@ -1,13 +1,15 @@
-# Rigged Game Corner
+# House Always Lose
 
-Win every time at Goldenrod's **Game Corner**. The slot machines line up three
-7s for the **300-coin jackpot on every spin**, and **Card Flip** turns over a
-card that always matches the square you bet. You still pay to play — you just
-stop losing.
+At Goldenrod's **Game Corner**, the house always loses. The slot machines line
+up three 7s for the **300-coin jackpot on every spin**, and **Card Flip** turns
+over a card that always matches the square you bet. You still pay to play — you
+just stop losing.
 
-The persona: **the fixer who got to the machines first.** Nothing on screen is
+![Pulling the slots and hitting three 7s every time at the Goldenrod Game Corner](docs/house-always-lose.gif)
+
+*The persona: **the fixer who got to the machines first.** Nothing on screen is
 faked — the reels really stop on three 7s, the card you flip really is a match —
-the odds behind them are simply yours now.
+the odds behind them are simply yours now.*
 
 ## What it changes
 
@@ -56,7 +58,7 @@ game to the cart's real odds with no reload.
 
 ## Install
 
-**[Download the latest `rigged_game_corner-*.zip` from Releases](https://github.com/jramiresbrito/rigged-game-corner/releases/latest)**
+**[Download the latest `house_always_lose-*.zip` from Releases](https://github.com/jramiresbrito/house-always-lose/releases/latest)**
 
 Then, in Gen1Recomp:
 
@@ -68,7 +70,7 @@ Then, in Gen1Recomp:
 
 ### Options
 
-**MOD OPTIONS → Rigged Game Corner**
+**MOD OPTIONS → House Always Lose**
 
 | Setting | Default | |
 |---|---|---|
@@ -81,7 +83,7 @@ Then, in Gen1Recomp:
 
 ### Installing from source
 
-Copy this folder into your game's `mods/` folder as `mods/rigged_game_corner`,
+Copy this folder into your game's `mods/` folder as `mods/house_always_lose`,
 then enable it in the mods tab. The folder name must match the manifest `id`.
 
 ## Compatibility
@@ -106,7 +108,7 @@ when the toggle is on and delegate to the cart's own function when it is off. No
 engine source, any Lua 5.1+:
 
 ```sh
-lua tests/rigged_game_corner_test.lua
+lua tests/house_always_lose_test.lua
 ```
 
 ## License
