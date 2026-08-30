@@ -1,0 +1,23 @@
+{
+  "id": "rigged_game_corner",
+  "name": "Rigged Game Corner",
+  "version": "0.1.0",
+  "api": 2,
+  "entry": "main.lua",
+  "options_schema": "options.lua",
+  "profile": "content",
+  "games": [
+    "gen2"
+  ],
+  "category": "TWEAK",
+  "priority": 100,
+  "author": "jramiresbrito",
+  "dependencies": [],
+  "optional_dependencies": [],
+  "conflicts": [],
+  "permissions": [
+    "engine_internals"
+  ],
+  "github": "jramiresbrito/rigged-game-corner",
+  "description": "Win every time at Goldenrod's Game Corner. Slots line up three 7s for the 300-coin jackpot on every spin, at any bet, and Card Flip turns over a card that always matches the square you bet -- both with the reels and cards honestly showing the win. You still pay to play; you just stop losing. Two toggles, one per game, both on by default."
+}

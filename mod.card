@@ -1,0 +1,24 @@
+-- Sharing metadata.  Read by tooling and the manager detail pane; never by
+-- the loader's merge.
+return {
+  summary = "Goldenrod's Game Corner, rigged in your favour: slots always jackpot, Card Flip always wins.",
+  author = "jramiresbrito",
+  tags = { "cheat", "quality-of-life", "game-corner", "coins", "gen2" },
+  differences = {
+    changed = {
+      "every slot spin stops on three 7s down the middle row and pays the 300-coin jackpot, on any machine and at any bet",
+      "Card Flip turns over a card that matches the square you bet, at the best rate that square pays (up to the 72-coin exact card)",
+    },
+    unchanged = {
+      "the bet you pay to spin or to play a hand -- you still spend coins, you just always win",
+      "the reels and the face-up card, which honestly show the winning result; nothing on screen is faked",
+      "the coin case cap of 9999, the payout animation, the fanfares and every other Game Corner screen",
+      "the four Card Flip corner squares that no card can win, which are left exactly as the cart deals them",
+    },
+    known = {
+      "Gen 2 only: the Game Corner, its slot machines and Card Flip exist only on Gold/Silver/Crystal, and this is verified on Gold",
+      "it is a cheat by design -- the case fills to 9999 in about 34 jackpots, so turn a game's toggle off when you have the coins you want",
+    },
+  },
+  compat = { engine = ">=0.1.0 <2.0.0", modApi = 2 },
+}

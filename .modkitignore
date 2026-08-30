@@ -1,0 +1,4 @@
+# Repository material that does not need to be installed with the mod.
+# The suite needs no engine modules, but it is developer material, not
+# gameplay, so it stays out of the shipped archive.
+tests/rigged_game_corner_test.lua
